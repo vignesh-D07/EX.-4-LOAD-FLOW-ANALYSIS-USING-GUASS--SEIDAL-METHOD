@@ -77,6 +77,7 @@ S.No.	Observation	Voltage (kV) / Current (A)
 8	Bus 3 feeder current	744.8 A
 9	Bus 5 feeder current	744.8 A
 10	Bus 4 feeder current	473.1 A
+<img width="365" height="214" alt="PSAEXP4" src="https://github.com/user-attachments/assets/059dbb1c-9588-4c4a-95c4-940719a5fe7a" />
 
 # CONCLUSION:
 The ETAP-supported learning activity provides students with an applied understanding of load-flow analysis and the Gauss–Seidel iterative concept. By connecting bus classification and voltage-update theory with a practical single-line network model, students can observe how system data influence bus voltages and power flows. The activity encourages analytical thinking, software familiarity, and interpretation of power-system operating conditions
